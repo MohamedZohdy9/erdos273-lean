@@ -1,0 +1,10 @@
+Erdos273.full_exclusion_twenty_two_million : Erdos273.ExcludesOn 1 11000000
+@Erdos273.no_cover_below_twenty_two_million : ∀ {L : Nat},
+  0 < L → L < 22000000 → ∀ (a : Nat → Nat), ¬Erdos273.CoversPeriod L a
+Erdos273.integer_cover_lcm_ge_twenty_two_million : ∀ (classes : List Erdos273.ResidueClass),
+  (∀ (c : Erdos273.ResidueClass), c ∈ classes → Erdos273.eligible c.fst) →
+    List.Pairwise (fun c d => c.fst ≠ d.fst) classes →
+      Erdos273.CoversIntegers classes → 22000000 ≤ Erdos273.coverLCM classes
+'Erdos273.full_exclusion_twenty_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos273.no_cover_below_twenty_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos273.integer_cover_lcm_ge_twenty_two_million' depends on axioms: [propext, Classical.choice, Quot.sound]

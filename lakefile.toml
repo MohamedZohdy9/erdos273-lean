@@ -1,0 +1,8 @@
+name = "certkit"
+defaultTargets = ["Erdos273"]
+
+[[lean_lib]]
+name = "CertKit"
+
+[[lean_lib]]
+name = "Erdos273"

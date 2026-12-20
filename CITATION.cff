@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this proof, please cite it as below."
+title: "Erdős Problem #273: a Lean-checked lower bound on the LCM (22,000,000)"
+type: software
+authors:
+  - family-names: Zohdy
+    given-names: Mohamed
+repository-code: "https://github.com/MohamedZohdy9/erdos273-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - Erdős problems
+  - covering systems
+  - Lean 4
+  - formal verification
